@@ -127,6 +127,6 @@ deepfake-detection/
 
 ## Contact
 
-Your Name - [@gagan_londe](https://x.com/gagan_londe?t=cbrm8mkuG2PL8IviyT3_IQ&s=08)
+Your Name - [@Manoj A](https://x.com/Manoj?t=cbrm8mkuG2PL8IviyT3_IQ&s=08)
 
-Project Link: [https://github.com/GaganLonde/DeepFakeDetection](https://github.com/GaganLonde/DeepFakeDetection)
+Project Link: [https://github.com/Manoj/DeepFakeDetection](https://github.com/Manoj/DeepFakeDetection)
