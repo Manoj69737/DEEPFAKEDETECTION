@@ -1,0 +1,36 @@
+{
+  email you@example.com
+}
+
+# Local development: serve on http://localhost
+:80 {
+  encode gzip
+
+  # Proxy API and strip the /api prefix so FastAPI sees /predict
+  handle_path /api/* {
+    reverse_proxy backend:8000
+  }
+
+  # Everything else to frontend
+  reverse_proxy frontend:8080
+}
+
+# Replace example.com with your domain
+example.com {
+  encode gzip
+
+  # Proxy API and strip the /api prefix so FastAPI sees /predict
+  handle_path /api/* {
+    reverse_proxy backend:8000
+  }
+
+  # Everything else to frontend
+  reverse_proxy frontend:8080
+}
+
+# Optional: expose API on a subdomain
+# api.example.com {
+#   reverse_proxy backend:8000
+# }
+
+
